@@ -1,0 +1,13 @@
+
+# These configs will act as global configs for all services that points to config server (dento-cofig-server)
+
+spring:
+  jackson:
+    serialization:
+      indent-output: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
