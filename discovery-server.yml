@@ -6,6 +6,10 @@ spring:
     name: discovery-server
   config:
     import: optional:config-server
+    fail-fast: true
+    enabled: false
+    import-check:
+      enabled: false
 
 #  cloud:
 #    config:
